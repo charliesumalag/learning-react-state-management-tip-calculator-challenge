@@ -1,16 +1,34 @@
-# React + Vite
+# 💸 Tip Calculator Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-18.2.0-blue?logo=react&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green) ![JavaScript](https://img.shields.io/badge/JS-ES6-yellow?logo=javascript)
 
-Currently, two official plugins are available:
+A **simple and interactive Tip Calculator** built with **React**, allowing you to calculate tips for yourself and a friend based on the **bill amount** and service quality. Includes a **reset feature** and dynamically updates the **total payment**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Live Demo:** [Click here](#) *(replace `#` with your deployed link, e.g., GitHub Pages or Vercel)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌟 Features
 
-## Expanding the ESLint configuration
+- ✅ Enter your **bill amount** and see the **calculated total**
+- ✅ Select your **tip percentage** and your **friend’s tip percentage**
+- ✅ Calculates the **combined tip** and **total amount** dynamically
+- ✅ **Reset button** to clear all inputs
+- ✅ **Responsive and clean design**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshot
+
+![Tip Calculator Screenshot](https://via.placeholder.com/600x400?text=Tip+Calculator+Demo)
+*Replace this placeholder with your actual screenshot.*
+
+---
+
+## 🛠️ Technologies Used
+
+- **React** (Functional Components & Hooks)
+- **CSS** for styling
+- **JavaScript** for logic and calculations
+
+---
