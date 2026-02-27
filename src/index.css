@@ -1,5 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
 *, *::after, *::before{
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+}
+body{
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+}
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  line-height: inherit;
+}
+.wrapper{
+  display: flex;
+  justify-content: center;
+}
+
+.main-container{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.container{
+  display: flex;
+  gap: 0.5rem;
+}
+input, select{
+  padding: 3px;
+}
+.total {
+  font-size: 22px;
+  font-weight: bold;
 }
