@@ -4,10 +4,6 @@
 
 A **simple and interactive Tip Calculator** built with **React**, allowing you to calculate tips for yourself and a friend based on the **bill amount** and service quality. Includes a **reset feature** and dynamically updates the **total payment**.
 
-**Live Demo:** [Click here](#) *(replace `#` with your deployed link, e.g., GitHub Pages or Vercel)*
-
----
-
 ## 🌟 Features
 
 - ✅ Enter your **bill amount** and see the **calculated total**
@@ -16,19 +12,18 @@ A **simple and interactive Tip Calculator** built with **React**, allowing you t
 - ✅ **Reset button** to clear all inputs
 - ✅ **Responsive and clean design**
 
----
 
 ## 📸 Screenshot
 
-![Tip Calculator Screenshot](https://via.placeholder.com/600x400?text=Tip+Calculator+Demo)
+![Tip Calculator Screenshot](public/tipcalculator.png)
+
+*This shows the bill input, tip dropdowns, and total calculation.*
+
 *Replace this placeholder with your actual screenshot.*
 
----
 
 ## 🛠️ Technologies Used
 
 - **React** (Functional Components & Hooks)
 - **CSS** for styling
 - **JavaScript** for logic and calculations
-
----
